@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(130deg, #ff9a44 0%, #d62196 50%, #a020f0 100%);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.main-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Card section*/
+.card {
+    background: white;
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    padding-bottom: 70px;
+    position: relative;
+}
+
+
+.card-header {
+    border: none;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    font-weight: bold;
+    color: white;
+    border-bottom-left-radius: 50% 60%;
+    border-bottom-right-radius: 50% 60%;
+    margin-bottom: 20px;
+}
+
+.card-body {
+    padding: 25px;
+    color: #444;
+    font-size: 15px;
+}
+
+/* Button section*/
+.btn-read {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Color Themes for cards */
+.theme-1 {
+    background-color: #ffb100;
+}
+.theme-2 {
+    background-color: #e61b6b;
+}
+.theme-3 {
+    background-color: #a000f0;
+}
+
+/*Media Queries*/
+@media (max-width: 768px) {
+    body {
+        height: auto;
+    }
+    .main-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
